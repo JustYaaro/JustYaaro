@@ -42,8 +42,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=realyaaro-cyber&show_icons=true&theme=github_dark&hide_border=true" alt="YaaroX's GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realyaaro-cyber&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165">
+<img src="https://github-readme-stats.vercel.app/api?username=JustYaaro&show_icons=true&theme=github_dark&hide_border=true" alt="YaaroX's GitHub stats" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JustYaaro&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165">
 
 </div>
 
