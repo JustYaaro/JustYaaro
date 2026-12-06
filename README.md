@@ -55,4 +55,4 @@
 
 </div>
 
-[![README badge: host
+<a href="https://enzonic.com/r/FBJF9UMV" target="_blank" rel="noopener"><img src="https://cdn.rapidfile.cc/bmJeZI8xSkc7/readme-badge-hosted-by-enzonic.png" alt="README badge: hosted by Enzonic" width="261" height="40"></a>
