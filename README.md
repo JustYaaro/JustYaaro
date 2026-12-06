@@ -54,3 +54,5 @@
 **ZERON — Developed by YaaroX**
 
 </div>
+
+[![README badge: host
