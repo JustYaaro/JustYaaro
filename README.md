@@ -36,7 +36,7 @@
 
 > A complete Discord server platform in a single bot: **45 slash commands**, an OAuth2 web dashboard, a full economy with fishing and collectibles, server events with brackets, a giveaway and ticket system — and an AI assistant that actually knows the game our community plays.
 
-🌐 **Live dashboard:** [zeronx.enzonic.dev](https://zeronx.enzonic.dev/)
+🌐 **Live dashboard:** [justzeron.enzonic.dev](https://justzeron.enzonic.dev/)
 
 ## 📊 GitHub Stats
 
