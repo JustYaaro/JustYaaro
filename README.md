@@ -55,4 +55,6 @@
 
 </div>
 
-<a href="https://enzonic.com/r/FBJF9UMV" target="_blank" rel="noopener"><img src="https://cdn.rapidfile.cc/TENqFkiurLrD/readme-badge-large-hosted-by-enzonic.png" alt="README badge, large: hosted by Enzonic" width="374" height="56"></a>
+<p align="center">
+  <a href="https://enzonic.com/r/FBJF9UMV" target="_blank" rel="noopener"><img src="https://cdn.rapidfile.cc/TENqFkiurLrD/readme-badge-large-hosted-by-enzonic.png" alt="README badge, large: hosted by Enzonic" width="374" height="56"></a>
+</p>
