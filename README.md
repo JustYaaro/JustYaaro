@@ -12,10 +12,9 @@
 
 ## 🚀 About Me
 
-- 🤖 I build and maintain **ZERON** — a feature-rich Discord bot with a web dashboard: moderation, economy, tickets, giveaways, events, music, and an AI assistant
-- 🧠 ZERON's AI carries a built-in knowledge base for the Roblox game *Wanted* and answers players' questions in their own language
-- 🎮 I lead **SAS — Special Assault Squadron**, a community for the Roblox game *Wanted* by DevvGames
-- 🌱 Always leveling up my JavaScript and Node.js backend skills
+- 🤖 I build **Zeron** — a Discord bot with 48 commands, a web dashboard, AI chat, music, moderation, and a $ / Gem economy with Premium
+- 🎮 I lead **SAS — Special Assault Squadron**, a community for the Roblox game *Wanted*
+- 🌱 Building with JavaScript and Node.js
 
 ## 🛠️ Tech Stack
 
