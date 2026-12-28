@@ -13,7 +13,6 @@
 ## 🚀 About Me
 
 - 🤖 I build **Zeron** — a Discord bot with 48 commands, a web dashboard, AI chat, music, moderation, and a $ / Gem economy with Premium
-- 🎮 I lead **SAS — Special Assault Squadron**, a community for the Roblox game *Wanted*
 - 🌱 Building with JavaScript and Node.js
 
 ## 🛠️ Tech Stack
