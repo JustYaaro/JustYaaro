@@ -1,58 +1,40 @@
-<div align="center">
-
-<img src="profile-banner.png" alt="YaaroX — Discord Bot Developer" width="100%">
-
-# Hi, I'm YaaroX 👋
-
-**Discord Bot Developer** · Creator of **ZERON**
-
-</div>
-
----
-
-## 🚀 About Me
-
-- 🤖 I build **Zeron** — a Discord bot with 48 commands, a web dashboard, AI chat, music, moderation, and a $ / Gem economy with Premium
-- 🌱 Building with JavaScript and Node.js
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![discord.js](https://img.shields.io/badge/discord.js-5865F2?logo=discord&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
-</div>
-
-## ⭐ Featured Project — ZERON
-
-> A complete Discord server platform in a single bot: **45 slash commands**, an OAuth2 web dashboard, a full economy with fishing and collectibles, server events with brackets, a giveaway and ticket system — and an AI assistant that actually knows the game our community plays.
-
-🌐 **Live dashboard:** [justzeron.enzonic.dev](https://justzeron.enzonic.dev/)
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=JustYaaro&show_icons=true&theme=github_dark&hide_border=true" alt="YaaroX's GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JustYaaro&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" height="165">
-
-</div>
-
----
-
-<div align="center">
-
-**ZERON — Developed by YaaroX**
-
-</div>
+<p align="center">
+  <img src="./assets/hero.svg?v=1" alt="JustYaaro - Discord Bot Developer, Web Developer, App Builder, Team Zeron Owner" width="900">
+</p>
 
 <p align="center">
-  <a href="https://enzonic.com/r/FBJF9UMV" target="_blank" rel="noopener"><img src="https://cdn.rapidfile.cc/TENqFkiurLrD/readme-badge-large-hosted-by-enzonic.png" alt="README badge, large: hosted by Enzonic" width="374" height="56"></a>
+  <img src="./assets/about-life.svg?v=1" alt="What I build: Discord bots, web dashboards, offline apps and learning sites" width="900">
+</p>
+
+<p align="center">
+  <img src="./assets/stack.svg?v=1" alt="Stack: JavaScript, Node.js, Discord.js, HTML/CSS, GitHub and Android apps" width="900">
+</p>
+
+<p align="center">
+  <img src="./assets/id-dashboard.svg?v=1" alt="JustYaaro builder card - Team Zeron Owner, Bangladesh" width="900">
+</p>
+
+## Projects
+
+| Project | What it is | Link |
+| --- | --- | --- |
+| **Zeron** | All-in-one Discord bot with 48 commands, dashboard, AI chat, music, moderation and a $ / Gem economy with Premium | [Dashboard](https://justzeron.enzonic.dev) |
+| **Mesh Messenger** | Offline mesh Android messaging app | [GitHub](https://github.com/JustYaaro/Mesh-Messenger-) |
+| **zMail** | ModMail-style Discord bot by Team Zeron | [Support](https://discord.gg/ZkEdkaH4ju) |
+| **Tajweed Practice** | English Tajweed learning website with recorded clips | [Website](https://tajweedpractice.wispbyte.app/) |
+
+<p align="center">
+  <img src="./assets/connect.svg?v=1" alt="Connect with JustYaaro on GitHub, Discord, Patreon and the Zeron website" width="900">
+</p>
+
+<p align="center">
+  <a href="https://github.com/JustYaaro">GitHub</a> ·
+  <a href="https://discord.gg/ZkEdkaH4ju">Discord Support</a> ·
+  <a href="https://www.patreon.com/c/TeamZeron">Patreon</a> ·
+  <a href="https://justzeron.enzonic.dev">Zeron Dashboard</a> ·
+  <a href="https://tajweedpractice.wispbyte.app/">Tajweed Practice</a>
+</p>
+
+<p align="center">
+  <a href="https://enzonic.com/r/FBJF9UMV"><img src="https://cdn.rapidfile.cc/TENqFkiurLrD/readme-badge-large-hosted-by-enzonic.png" alt="Hosted by Enzonic" width="374" height="56"></a>
 </p>

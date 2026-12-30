@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#101d33"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#46BBFF"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#46BBFF" stop-opacity="0.28"/><stop offset="1" stop-color="#46BBFF" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.07"/></pattern>
+
+</defs>
+<style>
+text{font-family:Verdana, Geneva, DejaVu Sans, sans-serif;fill:#f2f6ff}
+.mut{fill:#9fb3c8} .blue{fill:#46BBFF} .mono{font-family:Consolas, DejaVu Sans Mono, monospace}
+.rise{animation:rise .9s ease both} .rise2{animation:rise .9s .15s ease both} .rise3{animation:rise .9s .3s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.role{opacity:0;animation:cycle 12s infinite} .r1{opacity:1} .r2{animation-delay:3s} .r3{animation-delay:6s} .r4{animation-delay:9s}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}21%{opacity:1}25%,100%{opacity:0}}
+.slide{opacity:0;animation:slide 12s infinite} .s1{opacity:1} .s2{animation-delay:4s} .s3{animation-delay:8s}
+@keyframes slide{0%{opacity:0}4%{opacity:1}29%{opacity:1}33%,100%{opacity:0}}
+.bar{transform-origin:left;animation:bar 4s linear infinite}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.swing{transform-origin:450px 0;animation:swing 5s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-1.7deg)}to{transform:rotate(1.7deg)}}
+.orbit{transform-origin:450px 165px;animation:spin 26s linear infinite}
+.orbit2{transform-origin:450px 165px;animation:spinr 34s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}} @keyframes spinr{to{transform:rotate(-360deg)}}
+.nudge{animation:nudge 1.8s ease-in-out infinite alternate}
+@keyframes nudge{from{transform:translateX(0)}to{transform:translateX(6px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important} .role,.slide{opacity:0} .r1,.s1{opacity:1}}
+</style>
+<rect width="900" height="330" rx="24" fill="url(#bg)"/>
+<rect width="900" height="330" rx="24" fill="url(#glow)"/>
+<rect width="900" height="330" rx="24" fill="url(#dots)"/>
+<rect x="1" y="1" width="898" height="328" rx="23" fill="none" stroke="#22344f"/>
+<text x="48" y="58" font-size="17" class="mono blue">ABOUT</text><text x="48" y="102" font-size="38" font-weight="900">What I build</text><circle cx="58" cy="134" r="5" fill="#46BBFF"/><text x="78" y="140" font-size="19" font-weight="bold">Discord bots</text><text x="78" y="164" font-size="15" class="mut">Economy, music, moderation, AI chat</text><circle cx="58" cy="182" r="5" fill="#46BBFF"/><text x="78" y="188" font-size="19" font-weight="bold">Web dashboards</text><text x="78" y="212" font-size="15" class="mut">Control everything from one place</text><circle cx="58" cy="230" r="5" fill="#46BBFF"/><text x="78" y="236" font-size="19" font-weight="bold">Offline apps</text><text x="78" y="260" font-size="15" class="mut">Mesh messaging without internet</text><circle cx="58" cy="278" r="5" fill="#46BBFF"/><text x="78" y="284" font-size="19" font-weight="bold">Learning sites</text><text x="78" y="308" font-size="15" class="mut">Recorded Tajweed practice for kids</text><g class="slide s1"><rect x="520" y="62" width="332" height="196" rx="20" fill="#111a2e" stroke="#22344f"/><text x="548" y="122" font-size="30" font-weight="900">Zeron</text><text x="548" y="158" font-size="18" class="blue">All-in-one Discord bot</text><text x="548" y="192" font-size="16" class="mut">48 commands, $ / Gem economy, Premium</text></g><g class="slide s2"><rect x="520" y="62" width="332" height="196" rx="20" fill="#111a2e" stroke="#22344f"/><text x="548" y="122" font-size="30" font-weight="900">Mesh Messenger</text><text x="548" y="158" font-size="18" class="blue">Offline mesh Android app</text><text x="548" y="192" font-size="16" class="mut">WhatsApp-style chat, no server needed</text></g><g class="slide s3"><rect x="520" y="62" width="332" height="196" rx="20" fill="#111a2e" stroke="#22344f"/><text x="548" y="122" font-size="30" font-weight="900">Tajweed Practice</text><text x="548" y="158" font-size="18" class="blue">English learning website</text><text x="548" y="192" font-size="16" class="mut">Recorded clips, progress on device</text></g><rect x="520" y="282" width="100" height="6" rx="3" fill="#22344f"/><rect class="bar" x="520" y="282" width="100" height="6" rx="3" fill="#46BBFF" style="animation-delay:0s;transform-origin:520px 285px"/><rect x="632" y="282" width="100" height="6" rx="3" fill="#22344f"/><rect class="bar" x="632" y="282" width="100" height="6" rx="3" fill="#46BBFF" style="animation-delay:4s;transform-origin:632px 285px"/><rect x="744" y="282" width="100" height="6" rx="3" fill="#22344f"/><rect class="bar" x="744" y="282" width="100" height="6" rx="3" fill="#46BBFF" style="animation-delay:8s;transform-origin:744px 285px"/></svg>
