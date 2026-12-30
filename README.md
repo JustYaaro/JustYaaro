@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=1" alt="JustYaaro - Discord Bot Developer, Web Developer, App Builder, Team Zeron Owner" width="900">
+  <img src="./assets/hero.svg?v=2" alt="JustYaaro - Discord Bot Developer, Web Developer, App Builder, Team Zeron Owner" width="900">
 </p>
 
 <p align="center">
-  <img src="./assets/about-life.svg?v=1" alt="What I build: Discord bots, web dashboards, offline apps and learning sites" width="900">
+  <img src="./assets/about-life.svg?v=2" alt="What I build: Discord bots, web dashboards, offline apps and learning sites" width="900">
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=1" alt="Stack: JavaScript, Node.js, Discord.js, HTML/CSS, GitHub and Android apps" width="900">
+  <img src="./assets/stack.svg?v=2" alt="Stack: JavaScript, Node.js, Discord.js, HTML/CSS, GitHub and Android apps" width="900">
 </p>
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=1" alt="JustYaaro builder card - Team Zeron Owner, Bangladesh" width="900">
+  <img src="./assets/id-dashboard.svg?v=2" alt="JustYaaro builder card - Team Zeron Owner, Bangladesh" width="900">
 </p>
 
 ## Projects
@@ -24,7 +24,7 @@
 | **Tajweed Practice** | English Tajweed learning website with recorded clips | [Website](https://tajweedpractice.wispbyte.app/) |
 
 <p align="center">
-  <img src="./assets/connect.svg?v=1" alt="Connect with JustYaaro on GitHub, Discord, Patreon and the Zeron website" width="900">
+  <img src="./assets/connect.svg?v=2" alt="Connect with JustYaaro on GitHub, Discord, Patreon and the Zeron website" width="900">
 </p>
 
 <p align="center">

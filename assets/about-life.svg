@@ -1,33 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#101d33"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a101d"/><stop offset=".55" stop-color="#0c1526"/><stop offset="1" stop-color="#0e1c33"/></linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#46BBFF"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
-<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#46BBFF" stop-opacity="0.28"/><stop offset="1" stop-color="#46BBFF" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.07"/></pattern>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14213a"/><stop offset="1" stop-color="#0d1626"/></linearGradient>
+<linearGradient id="hair" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#46BBFF" stop-opacity="0"/><stop offset=".5" stop-color="#46BBFF"/><stop offset="1" stop-color="#46BBFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="foil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#bfe9ff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".88" cy=".05" r=".75"><stop offset="0" stop-color="#46BBFF" stop-opacity=".34"/><stop offset="1" stop-color="#46BBFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".04" cy="1" r=".6"><stop offset="0" stop-color="#46BBFF" stop-opacity=".16"/><stop offset="1" stop-color="#46BBFF" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff" opacity=".06"/></pattern>
 
 </defs>
 <style>
-text{font-family:Verdana, Geneva, DejaVu Sans, sans-serif;fill:#f2f6ff}
+text{font-family:Verdana, Geneva, DejaVu Sans, sans-serif;fill:#f4f8ff}
 .mut{fill:#9fb3c8} .blue{fill:#46BBFF} .mono{font-family:Consolas, DejaVu Sans Mono, monospace}
-.rise{animation:rise .9s ease both} .rise2{animation:rise .9s .15s ease both} .rise3{animation:rise .9s .3s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both} .rise2{animation:rise .9s .18s cubic-bezier(.2,.8,.2,1) both} .rise3{animation:rise .9s .36s cubic-bezier(.2,.8,.2,1) both} .rise4{animation:rise .9s .54s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+.caret{animation:blink 1s steps(1) infinite}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+.mask{clip-path:inset(0 100% 0 0);animation:mask 1s cubic-bezier(.7,0,.2,1) .45s forwards}
+@keyframes mask{to{clip-path:inset(0 0 0 0)}}
+.sweep{transform-origin:48px 0;transform:scaleX(0);animation:sweep .9s cubic-bezier(.7,0,.2,1) 1.15s forwards}
+@keyframes sweep{to{transform:scaleX(1)}}
 .role{opacity:0;animation:cycle 12s infinite} .r1{opacity:1} .r2{animation-delay:3s} .r3{animation-delay:6s} .r4{animation-delay:9s}
-@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}21%{opacity:1}25%,100%{opacity:0}}
+@keyframes cycle{0%{opacity:0;transform:translateY(12px)}4%{opacity:1;transform:translateY(0)}21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-10px)}}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
 .slide{opacity:0;animation:slide 12s infinite} .s1{opacity:1} .s2{animation-delay:4s} .s3{animation-delay:8s}
-@keyframes slide{0%{opacity:0}4%{opacity:1}29%{opacity:1}33%,100%{opacity:0}}
-.bar{transform-origin:left;animation:bar 4s linear infinite}
+@keyframes slide{0%{opacity:0;transform:translateX(26px)}4%{opacity:1;transform:translateX(0)}29%{opacity:1;transform:translateX(0)}33%,100%{opacity:0;transform:translateX(-18px)}}
+.bar{animation:bar 4s linear infinite}
 @keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.swing{transform-origin:450px 0;animation:swing 5s ease-in-out infinite alternate}
+.drop{animation:drop 1.6s cubic-bezier(.2,.8,.3,1) both}
+@keyframes drop{0%{opacity:0;transform:translateY(-46px)}60%{opacity:1;transform:translateY(6px)}80%{transform:translateY(-3px)}100%{opacity:1;transform:translateY(0)}}
+.swing{transform-origin:450px 0;animation:swing 5s ease-in-out 1.6s infinite alternate}
 @keyframes swing{from{transform:rotate(-1.7deg)}to{transform:rotate(1.7deg)}}
-.orbit{transform-origin:450px 165px;animation:spin 26s linear infinite}
-.orbit2{transform-origin:450px 165px;animation:spinr 34s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}} @keyframes spinr{to{transform:rotate(-360deg)}}
-.nudge{animation:nudge 1.8s ease-in-out infinite alternate}
-@keyframes nudge{from{transform:translateX(0)}to{transform:translateX(6px)}}
-@media (prefers-reduced-motion: reduce){*{animation:none !important} .role,.slide{opacity:0} .r1,.s1{opacity:1}}
+.foilmove{animation:foil 4.5s ease-in-out infinite}
+@keyframes foil{0%{transform:translateX(-260px) skewX(-14deg)}55%,100%{transform:translateX(300px) skewX(-14deg)}}
+.spinring{transform-origin:450px 208px;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 5s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+.nudge{animation:nudge 1.7s ease-in-out infinite alternate}
+@keyframes nudge{from{transform:translateX(0)}to{transform:translateX(7px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important} .typed,.mask{clip-path:inset(0 0 0 0)} .sweep{transform:scaleX(1)} .role,.slide{opacity:0} .r1,.s1{opacity:1} .caret{opacity:0}}
 </style>
-<rect width="900" height="330" rx="24" fill="url(#bg)"/>
-<rect width="900" height="330" rx="24" fill="url(#glow)"/>
-<rect width="900" height="330" rx="24" fill="url(#dots)"/>
-<rect x="1" y="1" width="898" height="328" rx="23" fill="none" stroke="#22344f"/>
-<text x="48" y="58" font-size="17" class="mono blue">ABOUT</text><text x="48" y="102" font-size="38" font-weight="900">What I build</text><circle cx="58" cy="134" r="5" fill="#46BBFF"/><text x="78" y="140" font-size="19" font-weight="bold">Discord bots</text><text x="78" y="164" font-size="15" class="mut">Economy, music, moderation, AI chat</text><circle cx="58" cy="182" r="5" fill="#46BBFF"/><text x="78" y="188" font-size="19" font-weight="bold">Web dashboards</text><text x="78" y="212" font-size="15" class="mut">Control everything from one place</text><circle cx="58" cy="230" r="5" fill="#46BBFF"/><text x="78" y="236" font-size="19" font-weight="bold">Offline apps</text><text x="78" y="260" font-size="15" class="mut">Mesh messaging without internet</text><circle cx="58" cy="278" r="5" fill="#46BBFF"/><text x="78" y="284" font-size="19" font-weight="bold">Learning sites</text><text x="78" y="308" font-size="15" class="mut">Recorded Tajweed practice for kids</text><g class="slide s1"><rect x="520" y="62" width="332" height="196" rx="20" fill="#111a2e" stroke="#22344f"/><text x="548" y="122" font-size="30" font-weight="900">Zeron</text><text x="548" y="158" font-size="18" class="blue">All-in-one Discord bot</text><text x="548" y="192" font-size="16" class="mut">48 commands, $ / Gem economy, Premium</text></g><g class="slide s2"><rect x="520" y="62" width="332" height="196" rx="20" fill="#111a2e" stroke="#22344f"/><text x="548" y="122" font-size="30" font-weight="900">Mesh Messenger</text><text x="548" y="158" font-size="18" class="blue">Offline mesh Android app</text><text x="548" y="192" font-size="16" class="mut">WhatsApp-style chat, no server needed</text></g><g class="slide s3"><rect x="520" y="62" width="332" height="196" rx="20" fill="#111a2e" stroke="#22344f"/><text x="548" y="122" font-size="30" font-weight="900">Tajweed Practice</text><text x="548" y="158" font-size="18" class="blue">English learning website</text><text x="548" y="192" font-size="16" class="mut">Recorded clips, progress on device</text></g><rect x="520" y="282" width="100" height="6" rx="3" fill="#22344f"/><rect class="bar" x="520" y="282" width="100" height="6" rx="3" fill="#46BBFF" style="animation-delay:0s;transform-origin:520px 285px"/><rect x="632" y="282" width="100" height="6" rx="3" fill="#22344f"/><rect class="bar" x="632" y="282" width="100" height="6" rx="3" fill="#46BBFF" style="animation-delay:4s;transform-origin:632px 285px"/><rect x="744" y="282" width="100" height="6" rx="3" fill="#22344f"/><rect class="bar" x="744" y="282" width="100" height="6" rx="3" fill="#46BBFF" style="animation-delay:8s;transform-origin:744px 285px"/></svg>
+<rect width="900" height="350" rx="26" fill="url(#bg)"/>
+<rect width="900" height="350" rx="26" fill="url(#glow)"/>
+<rect width="900" height="350" rx="26" fill="url(#glow2)"/>
+<rect width="900" height="350" rx="26" fill="url(#dots)"/>
+<rect x="26" y="0" width="848" height="2" fill="url(#hair)"/>
+<rect x="1" y="1" width="898" height="348" rx="25" fill="none" stroke="#243650"/>
+<text x="852" y="44" text-anchor="end" font-size="14" class="mono mut">02 / ABOUT</text>
+<rect x="48" y="45" width="26" height="3" rx="1.5" fill="#46BBFF"/><text x="84" y="58" font-size="16" letter-spacing="3" class="mono blue">ABOUT</text><text x="48" y="106" font-size="40" font-weight="900">What I build</text><rect x="48" y="128" width="420" height="46" rx="13" fill="url(#card)" stroke="#243650"/><rect x="48" y="128" width="4" height="46" rx="2" fill="#46BBFF"/><text x="72" y="149" font-size="17" font-weight="bold">Discord bots</text><text x="72" y="167" font-size="14" class="mut">Economy, music, moderation, AI chat</text><rect x="48" y="182" width="420" height="46" rx="13" fill="url(#card)" stroke="#243650"/><rect x="48" y="182" width="4" height="46" rx="2" fill="#46BBFF"/><text x="72" y="203" font-size="17" font-weight="bold">Web dashboards</text><text x="72" y="221" font-size="14" class="mut">Control everything from one place</text><rect x="48" y="236" width="420" height="46" rx="13" fill="url(#card)" stroke="#243650"/><rect x="48" y="236" width="4" height="46" rx="2" fill="#46BBFF"/><text x="72" y="257" font-size="17" font-weight="bold">Offline apps</text><text x="72" y="275" font-size="14" class="mut">Mesh messaging without internet</text><rect x="48" y="290" width="420" height="46" rx="13" fill="url(#card)" stroke="#243650"/><rect x="48" y="290" width="4" height="46" rx="2" fill="#46BBFF"/><text x="72" y="311" font-size="17" font-weight="bold">Learning sites</text><text x="72" y="329" font-size="14" class="mut">Recorded Tajweed practice for kids</text><g class="slide s1"><rect x="508" y="66" width="344" height="212" rx="22" fill="url(#card)" stroke="#46BBFF" stroke-opacity=".45"/><text x="806" y="138" text-anchor="end" font-size="64" font-weight="900" fill="#46BBFF" opacity=".16">01</text><text x="538" y="126" font-size="31" font-weight="900">Zeron</text><text x="538" y="162" font-size="18" class="blue">All-in-one Discord bot</text><text x="538" y="198" font-size="15" class="mut">48 commands, $ / Gem economy, Premium</text><rect x="538" y="226" width="120" height="4" rx="2" fill="url(#acc)"/></g><g class="slide s2"><rect x="508" y="66" width="344" height="212" rx="22" fill="url(#card)" stroke="#46BBFF" stroke-opacity=".45"/><text x="806" y="138" text-anchor="end" font-size="64" font-weight="900" fill="#46BBFF" opacity=".16">02</text><text x="538" y="126" font-size="31" font-weight="900">Mesh Messenger</text><text x="538" y="162" font-size="18" class="blue">Offline mesh Android app</text><text x="538" y="198" font-size="15" class="mut">WhatsApp-style chat, no server needed</text><rect x="538" y="226" width="120" height="4" rx="2" fill="url(#acc)"/></g><g class="slide s3"><rect x="508" y="66" width="344" height="212" rx="22" fill="url(#card)" stroke="#46BBFF" stroke-opacity=".45"/><text x="806" y="138" text-anchor="end" font-size="64" font-weight="900" fill="#46BBFF" opacity=".16">03</text><text x="538" y="126" font-size="31" font-weight="900">Tajweed Practice</text><text x="538" y="162" font-size="18" class="blue">English learning website</text><text x="538" y="198" font-size="15" class="mut">Recorded clips, progress on device</text><rect x="538" y="226" width="120" height="4" rx="2" fill="url(#acc)"/></g><rect x="508" y="300" width="106" height="6" rx="3" fill="#243650"/><rect class="bar" x="508" y="300" width="106" height="6" rx="3" fill="#46BBFF" style="animation-delay:0s;transform-origin:508px 303px"/><rect x="626" y="300" width="106" height="6" rx="3" fill="#243650"/><rect class="bar" x="626" y="300" width="106" height="6" rx="3" fill="#46BBFF" style="animation-delay:4s;transform-origin:626px 303px"/><rect x="744" y="300" width="106" height="6" rx="3" fill="#243650"/><rect class="bar" x="744" y="300" width="106" height="6" rx="3" fill="#46BBFF" style="animation-delay:8s;transform-origin:744px 303px"/></svg>
